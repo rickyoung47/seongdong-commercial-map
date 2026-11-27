@@ -15,3 +15,5 @@ The Worker reads the key from a secret and never includes it in this repository 
 - Commercial-area and restaurant data: Seoul Open Data Plaza (`TbgisTrdarRelm`, `LOCALDATA_072405_SD`, `LOCALDATA_072404_SD`).
 - Administrative boundaries: SGIS, adapted by [vuski/admdongkor](https://github.com/vuski/admdongkor), CC BY 4.0.
 - Roads and buildings: OpenStreetMap contributors, styled with CARTO vector tiles.
+
+Restaurant totals include records with coordinates inside the four displayed dong polygons. Current counts use the API's open status; the year-over-year comparison estimates the prior-year count from permit and closure dates (`APVPERMYMD`, `DCBYMD`).
