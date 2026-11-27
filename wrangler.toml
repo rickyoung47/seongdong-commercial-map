@@ -1,8 +1,9 @@
-name = "seongdong-commercial-map"
+﻿name = "seongdong-commercial-map"
 main = "worker.js"
 compatibility_date = "2026-11-27"
 
 [assets]
-directory = "."
+directory = "./public"
 binding = "ASSETS"
 not_found_handling = "single-page-application"
+
