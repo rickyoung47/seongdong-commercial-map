@@ -1,6 +1,6 @@
 # Seongdong Commercial Area Map
 
-A small Leaflet map that plots Seoul's commercial-area center coordinates in Seongdong-gu. Circle size approximates each API area's square-meter value.
+A MapLibre map for Seongsu 1-ga 1/2-dong and Seongsu 2-ga 1/3-dong. It shows only neighborhood boundaries, roads, buildings, commercial-area circles, and restaurant locations. Restaurant categories and year-over-year active-shop counts are filterable by business type.
 
 ## Run on Cloudflare Workers
 
@@ -8,4 +8,10 @@ A small Leaflet map that plots Seoul's commercial-area center coordinates in Seo
 2. Set the Seoul Open Data key as a Worker secret: `npx wrangler secret put SEOULDATA_KEY`.
 3. Deploy with `npx wrangler deploy`.
 
-The key is read by the Worker and is never included in this repository or browser code.
+The Worker reads the key from a secret and never includes it in this repository or browser code.
+
+## Data credits
+
+- Commercial-area and restaurant data: Seoul Open Data Plaza (`TbgisTrdarRelm`, `LOCALDATA_072405_SD`, `LOCALDATA_072404_SD`).
+- Administrative boundaries: SGIS, adapted by [vuski/admdongkor](https://github.com/vuski/admdongkor), CC BY 4.0.
+- Roads and buildings: OpenStreetMap contributors, styled with CARTO vector tiles.
